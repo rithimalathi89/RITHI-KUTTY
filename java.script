@@ -1,0 +1,46 @@
+
+// ❤️ RITHI MA ROMANTIC PORTFOLIO ❤️
+
+// Welcome message
+function showLove() {
+
+    alert(
+        "❤️ Hello RITHI MAH! ❤️\n\n" +
+        "You are beautiful, unique and special! 🌸\n" +
+        "Keep smiling and shining forever! ✨"
+    );
+
+}
+
+// Floating hearts animation
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("floating-heart");
+
+    const symbols = ["❤️", "💕", "💗", "💖", "🦋", "🌸"];
+
+    heart.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        Math.random() * 25 + 15 + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+
+}
+
+// Create floating hearts every 400 milliseconds
+setInterval(createHeart, 400);
+
+// Console welcome
+console.log(
+    "❤️ Welcome to RITHI MAH's Beautiful World ❤️"
+);
